@@ -9,7 +9,7 @@ import {
   useEffect,
 } from "react";
 
-// 🛍️ Cart item type
+
 interface CartItem {
   id: number;
   title: string;
@@ -18,7 +18,7 @@ interface CartItem {
   quantity: number;
 }
 
-// 🎯 Context type definition
+
 interface CartContextType {
   cartItems: CartItem[];
   addToCart: (product: Omit<CartItem, "quantity">) => void;
@@ -28,14 +28,14 @@ interface CartContextType {
   totalPrice: number;
 }
 
-// 🧠 Create the context
+
 const CartContext = createContext<CartContextType | undefined>(undefined);
 
-// 🧩 Provider component
+
 export function CartProvider({ children }: { children: ReactNode }) {
   const [cartItems, setCartItems] = useState<CartItem[]>([]);
 
-  // ✅ Load cart from localStorage (persist data)
+  
   useEffect(() => {
     const storedCart = localStorage.getItem("cart");
     if (storedCart) {
@@ -47,12 +47,12 @@ export function CartProvider({ children }: { children: ReactNode }) {
     }
   }, []);
 
-  // ✅ Save cart to localStorage whenever it changes
+  
   useEffect(() => {
     localStorage.setItem("cart", JSON.stringify(cartItems));
   }, [cartItems]);
 
-  // ➕ Add item to cart
+ 
   const addToCart = (product: Omit<CartItem, "quantity">) => {
     setCartItems((prev) => {
       const existing = prev.find((item) => item.id === product.id);

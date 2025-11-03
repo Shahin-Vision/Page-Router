@@ -37,15 +37,15 @@ export default function App({ Component, pageProps }: AppProps) {
   return (
     <CartProvider>
       <div className="d-flex flex-column min-vh-100">
-        {/* ✅ Navbar fixed at top */}
+       
         <Navigation />
 
-        {/* ✅ Main content area */}
+     
         <main className="flex-grow-1 pt-5 mt-3">
           <Component {...pageProps} />
         </main>
 
-        {/* ✅ Footer always at bottom */}
+        
         <Footer />
       </div>
     </CartProvider>

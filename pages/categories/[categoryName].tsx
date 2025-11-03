@@ -14,7 +14,7 @@ interface Product {
 
 export default function CategoryPage() {
   const router = useRouter();
-  const { categoryName } = router.query; // ✅ works in Pages Router
+  const { categoryName } = router.query; 
 
   const [products, setProducts] = useState<Product[]>([]);
   const [displayTitle, setDisplayTitle] = useState("");

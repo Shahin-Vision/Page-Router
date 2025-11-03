@@ -32,13 +32,13 @@ export default function ProductsPage() {
 
     loadProducts();
 
-    // Example: Reading cookies in client-side
+    
     const tokenCookie = document.cookie
       .split("; ")
       .find((row) => row.startsWith("authToken="));
     console.log("Token:", tokenCookie?.split("=")[1]);
 
-    // Example: Logging user agent (browser info)
+   
     console.log("User-Agent:", navigator.userAgent);
   }, []);
 

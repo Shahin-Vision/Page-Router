@@ -14,18 +14,17 @@ export default function LoginPage() {
 
     let finalEmail = email.trim();
 
-    // Auto-append @gmail.com if missing
+   
     if (!finalEmail.endsWith("@gmail.com")) {
       finalEmail += "@gmail.com";
     }
 
-    // Basic validation
     if (password.trim().length < 4) {
       setError("Password must be at least 4 characters long.");
       return;
     }
 
-    // Save user info
+   
     if (typeof window !== "undefined") {
       localStorage.setItem("user", finalEmail);
       document.cookie = `user=${finalEmail}; path=/; max-age=86400`; // valid for 1 day
@@ -48,7 +47,7 @@ export default function LoginPage() {
           {error && <div className="alert alert-danger">{error}</div>}
 
           <form onSubmit={handleLogin}>
-            {/* Email */}
+          
             <div className="mb-3">
               <label className="form-label">Email</label>
               <input
@@ -64,7 +63,7 @@ export default function LoginPage() {
               </small>
             </div>
 
-            {/* Password */}
+            
             <div className="mb-3">
               <label className="form-label">Password</label>
               <input

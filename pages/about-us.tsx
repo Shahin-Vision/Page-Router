@@ -14,7 +14,7 @@ export default function AboutPage() {
       </Head>
 
       <section className="container py-5 mt-5">
-        {/* Header */}
+       
         <div className="text-center mb-5">
           <h1 className="display-5 fw-bold text-primary">About Smile Shop</h1>
           <p className="lead text-muted">
@@ -22,7 +22,7 @@ export default function AboutPage() {
           </p>
         </div>
 
-        {/* Image + Content */}
+      
         <div className="row align-items-center mb-5">
           <div className="col-md-6 mb-4 mb-md-0 text-center">
             <Image
@@ -49,7 +49,7 @@ export default function AboutPage() {
           </div>
         </div>
 
-        {/* Mission + Values */}
+   
         <div className="row align-items-center mt-5">
           <div className="col-md-6 order-md-2 text-center">
             <Image
@@ -79,7 +79,7 @@ export default function AboutPage() {
           </div>
         </div>
 
-        {/* CTA */}
+    
         <div className="text-center mt-5">
           <h4 className="fw-bold mb-3">Join Our Journey</h4>
           <p className="text-muted mb-4">
